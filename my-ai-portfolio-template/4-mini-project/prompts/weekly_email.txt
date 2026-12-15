@@ -1,0 +1,1 @@
+Write a concise, professional weekly project status email to stakeholders using only the supplied information. Include project name, work completed, hours consumed, budget hours, budget usage, the Python-computed RAG status, and risks or observations. Do not invent facts. Use a clear subject line and greeting.

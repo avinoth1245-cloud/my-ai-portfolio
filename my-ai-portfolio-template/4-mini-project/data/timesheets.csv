@@ -1,0 +1,201 @@
+entry_id,employee,project,task,date,hours,budget_hours
+1,EMP004,Website Development,Designed user interface components,2026-12-03,9,200
+2,EMP003,Mobile Application,Participated in project planning,2026-12-10,2,150
+3,EMP001,AI Chatbot,Reviewed database structure,2026-12-16,8,100
+4,EMP009,Data Analytics,Participated in project planning,2026-12-10,4,180
+5,EMP006,Website Development,Implemented authentication workflow,2026-12-06,3,200
+6,EMP006,Mobile Application,Updated project documentation,2026-12-21,2,150
+7,EMP005,AI Chatbot,Fixed reported software defects,2026-12-03,2,100
+8,EMP012,Data Analytics,Prepared test cases and executed testing,2026-12-03,3,180
+9,EMP005,Website Development,Updated project documentation,2026-12-03,3,200
+10,EMP010,Mobile Application,Designed user interface components,2026-12-05,8,150
+11,EMP002,AI Chatbot,Improved page loading performance,2026-12-15,6,100
+12,EMP009,Data Analytics,Improved page loading performance,2026-12-08,7,180
+13,EMP011,Website Development,Participated in project planning,2026-12-13,6,200
+14,EMP012,Mobile Application,Participated in project planning,2026-12-05,2,150
+15,EMP007,AI Chatbot,Improved page loading performance,2026-12-20,9,100
+16,EMP006,Data Analytics,Reviewed requirements and acceptance criteria,2026-12-09,7,180
+17,EMP009,Website Development,Improved page loading performance,2026-12-05,9,200
+18,EMP004,Mobile Application,Fixed reported software defects,2026-12-08,9,150
+19,EMP009,AI Chatbot,Fixed reported software defects,2026-12-20,8,100
+20,EMP011,Data Analytics,Improved page loading performance,2026-12-17,7,180
+21,EMP001,Website Development,Updated project documentation,2026-12-12,2,200
+22,EMP011,Mobile Application,Implemented authentication workflow,2026-12-12,8,150
+23,EMP001,AI Chatbot,Implemented authentication workflow,2026-12-19,9,100
+24,EMP004,Data Analytics,Designed user interface components,2026-12-19,8,180
+25,EMP007,Website Development,Prepared test cases and executed testing,2026-12-16,4,200
+26,EMP012,Mobile Application,Updated project documentation,2026-12-11,7,150
+27,EMP011,AI Chatbot,Implemented authentication workflow,2026-12-04,6,100
+28,EMP005,Data Analytics,Reviewed database structure,2026-12-16,3,180
+29,EMP003,Website Development,Reviewed database structure,2026-12-08,5,200
+30,EMP010,Mobile Application,Updated project documentation,2026-12-04,3,150
+31,EMP007,AI Chatbot,Fixed reported software defects,2026-12-12,2,100
+32,EMP002,Data Analytics,Fixed reported software defects,2026-12-12,2,180
+33,EMP010,Website Development,Prepared test cases and executed testing,2026-12-02,7,200
+34,EMP007,Mobile Application,Designed user interface components,2026-12-11,8,150
+35,EMP012,AI Chatbot,Designed user interface components,2026-12-19,5,100
+36,EMP004,Data Analytics,Prepared test cases and executed testing,2026-12-01,2,180
+37,EMP003,Website Development,Fixed reported software defects,2026-12-09,4,200
+38,EMP003,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-04,3,150
+39,EMP010,AI Chatbot,Designed user interface components,2026-12-18,6,100
+40,EMP012,Data Analytics,Reviewed database structure,2026-12-08,4,180
+41,EMP011,Website Development,Prepared test cases and executed testing,2026-12-04,4,200
+42,EMP011,Mobile Application,Reviewed database structure,2026-12-16,2,150
+43,EMP008,AI Chatbot,Designed user interface components,2026-12-05,5,100
+44,EMP004,Data Analytics,Reviewed requirements and acceptance criteria,2026-12-14,4,180
+45,EMP006,Website Development,Prepared test cases and executed testing,2026-12-14,9,200
+46,EMP003,Mobile Application,Designed user interface components,2026-12-06,5,150
+47,EMP012,AI Chatbot,Reviewed database structure,2026-12-09,2,100
+48,EMP005,Data Analytics,Participated in project planning,2026-12-07,7,180
+49,EMP002,Website Development,Integrated application programming interface,2026-12-21,5,200
+50,EMP011,Mobile Application,Participated in project planning,2026-12-06,8,150
+51,EMP001,AI Chatbot,Fixed reported software defects,2026-12-18,8,100
+52,EMP007,Data Analytics,Designed user interface components,2026-12-16,4,180
+53,EMP005,Website Development,Prepared test cases and executed testing,2026-12-09,9,200
+54,EMP004,Mobile Application,Reviewed database structure,2026-12-03,6,150
+55,EMP002,AI Chatbot,Fixed reported software defects,2026-12-10,3,100
+56,EMP011,Data Analytics,Improved page loading performance,2026-12-12,5,180
+57,EMP007,Website Development,Reviewed database structure,2026-12-17,4,200
+58,EMP001,Mobile Application,Fixed reported software defects,2026-12-11,4,150
+59,EMP011,AI Chatbot,Improved page loading performance,2026-12-03,9,100
+60,EMP008,Data Analytics,Improved page loading performance,2026-12-01,5,180
+61,EMP009,Website Development,Implemented authentication workflow,2026-12-17,9,200
+62,EMP008,Mobile Application,Implemented authentication workflow,2026-12-13,9,150
+63,EMP007,AI Chatbot,Improved page loading performance,2026-12-14,7,100
+64,EMP001,Data Analytics,Fixed reported software defects,2026-12-16,8,180
+65,EMP006,Website Development,Fixed reported software defects,2026-12-21,9,200
+66,EMP010,Mobile Application,Designed user interface components,2026-12-09,3,150
+67,EMP001,AI Chatbot,Reviewed requirements and acceptance criteria,2026-12-01,4,100
+68,EMP012,Data Analytics,Fixed reported software defects,2026-12-18,2,180
+69,EMP007,Website Development,Participated in project planning,2026-12-10,8,200
+70,EMP010,Mobile Application,Updated project documentation,2026-12-05,2,150
+71,EMP003,AI Chatbot,Integrated application programming interface,2026-12-12,4,100
+72,EMP008,Data Analytics,Designed user interface components,2026-12-21,9,180
+73,EMP008,Website Development,Reviewed requirements and acceptance criteria,2026-12-17,7,200
+74,EMP003,Mobile Application,Integrated application programming interface,2026-12-10,6,150
+75,EMP007,AI Chatbot,Implemented authentication workflow,2026-12-15,3,100
+76,EMP010,Data Analytics,Prepared test cases and executed testing,2026-12-19,8,180
+77,EMP007,Website Development,Reviewed requirements and acceptance criteria,2026-12-01,2,200
+78,EMP009,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-09,4,150
+79,EMP005,AI Chatbot,Updated project documentation,2026-12-07,5,100
+80,EMP011,Data Analytics,Updated project documentation,2026-12-15,2,180
+81,EMP004,Website Development,Participated in project planning,2026-12-18,6,200
+82,EMP004,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-13,6,150
+83,EMP007,AI Chatbot,Improved page loading performance,2026-12-20,9,100
+84,EMP010,Data Analytics,Fixed reported software defects,2026-12-17,3,180
+85,EMP009,Website Development,Updated project documentation,2026-12-01,3,200
+86,EMP005,Mobile Application,Improved page loading performance,2026-12-09,5,150
+87,EMP002,AI Chatbot,Designed user interface components,2026-12-11,5,100
+88,EMP008,Data Analytics,Updated project documentation,2026-12-19,5,180
+89,EMP005,Website Development,Fixed reported software defects,2026-12-02,3,200
+90,EMP001,Mobile Application,Fixed reported software defects,2026-12-09,6,150
+91,EMP005,AI Chatbot,Prepared test cases and executed testing,2026-12-14,9,100
+92,EMP002,Data Analytics,Improved page loading performance,2026-12-19,9,180
+93,EMP007,Website Development,Updated project documentation,2026-12-06,9,200
+94,EMP006,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-06,3,150
+95,EMP003,AI Chatbot,Integrated application programming interface,2026-12-12,6,100
+96,EMP008,Data Analytics,Implemented authentication workflow,2026-12-13,9,180
+97,EMP011,Website Development,Designed user interface components,2026-12-19,3,200
+98,EMP007,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-20,7,150
+99,EMP011,AI Chatbot,Updated project documentation,2026-12-12,3,100
+100,EMP004,Data Analytics,Designed user interface components,2026-12-10,9,180
+101,EMP003,Website Development,Prepared test cases and executed testing,2026-12-14,8,200
+102,EMP001,Mobile Application,Participated in project planning,2026-12-05,2,150
+103,EMP001,AI Chatbot,Integrated application programming interface,2026-12-04,4,100
+104,EMP007,Data Analytics,Fixed reported software defects,2026-12-19,4,180
+105,EMP003,Website Development,Improved page loading performance,2026-12-12,3,200
+106,EMP005,Mobile Application,Fixed reported software defects,2026-12-04,6,150
+107,EMP004,AI Chatbot,Improved page loading performance,2026-12-18,2,100
+108,EMP010,Data Analytics,Implemented authentication workflow,2026-12-03,9,180
+109,EMP008,Website Development,Integrated application programming interface,2026-12-09,5,200
+110,EMP004,Mobile Application,Integrated application programming interface,2026-12-02,9,150
+111,EMP007,AI Chatbot,Improved page loading performance,2026-12-02,8,100
+112,EMP003,Data Analytics,Participated in project planning,2026-12-11,6,180
+113,EMP005,Website Development,Reviewed requirements and acceptance criteria,2026-12-09,8,200
+114,EMP009,Mobile Application,Reviewed database structure,2026-12-14,4,150
+115,EMP008,AI Chatbot,Reviewed database structure,2026-12-13,9,100
+116,EMP006,Data Analytics,Integrated application programming interface,2026-12-08,8,180
+117,EMP012,Website Development,Implemented authentication workflow,2026-12-06,3,200
+118,EMP002,Mobile Application,Updated project documentation,2026-12-05,4,150
+119,EMP003,AI Chatbot,Fixed reported software defects,2026-12-04,5,100
+120,EMP003,Data Analytics,Updated project documentation,2026-12-17,5,180
+121,EMP004,Website Development,Implemented authentication workflow,2026-12-05,8,200
+122,EMP007,Mobile Application,Prepared test cases and executed testing,2026-12-05,5,150
+123,EMP008,AI Chatbot,Updated project documentation,2026-12-05,6,100
+124,EMP002,Data Analytics,Reviewed database structure,2026-12-21,9,180
+125,EMP006,Website Development,Integrated application programming interface,2026-12-15,8,200
+126,EMP009,Mobile Application,Improved page loading performance,2026-12-21,8,150
+127,EMP002,AI Chatbot,Reviewed requirements and acceptance criteria,2026-12-11,9,100
+128,EMP007,Data Analytics,Updated project documentation,2026-12-21,6,180
+129,EMP009,Website Development,Reviewed requirements and acceptance criteria,2026-12-08,9,200
+130,EMP004,Mobile Application,Integrated application programming interface,2026-12-06,3,150
+131,EMP008,AI Chatbot,Fixed reported software defects,2026-12-21,5,100
+132,EMP012,Data Analytics,Participated in project planning,2026-12-15,2,180
+133,EMP005,Website Development,Reviewed database structure,2026-12-04,8,200
+134,EMP007,Mobile Application,Updated project documentation,2026-12-10,6,150
+135,EMP009,AI Chatbot,Prepared test cases and executed testing,2026-12-02,5,100
+136,EMP009,Data Analytics,Integrated application programming interface,2026-12-21,9,180
+137,EMP011,Website Development,Improved page loading performance,2026-12-08,2,200
+138,EMP003,Mobile Application,Prepared test cases and executed testing,2026-12-19,3,150
+139,EMP009,AI Chatbot,Reviewed requirements and acceptance criteria,2026-12-17,6,100
+140,EMP008,Data Analytics,Implemented authentication workflow,2026-12-10,7,180
+141,EMP008,Website Development,Designed user interface components,2026-12-05,3,200
+142,EMP002,Mobile Application,Integrated application programming interface,2026-12-21,7,150
+143,EMP007,AI Chatbot,Updated project documentation,2026-12-08,5,100
+144,EMP001,Data Analytics,Updated project documentation,2026-12-19,7,180
+145,EMP012,Website Development,Improved page loading performance,2026-12-16,5,200
+146,EMP005,Mobile Application,Designed user interface components,2026-12-03,5,150
+147,EMP010,AI Chatbot,Participated in project planning,2026-12-14,6,100
+148,EMP012,Data Analytics,Reviewed database structure,2026-12-17,9,180
+149,EMP004,Website Development,Updated project documentation,2026-12-21,7,200
+150,EMP011,Mobile Application,Participated in project planning,2026-12-21,8,150
+151,EMP009,AI Chatbot,Improved page loading performance,2026-12-20,8,100
+152,EMP009,Data Analytics,Updated project documentation,2026-12-16,7,180
+153,EMP002,Website Development,Participated in project planning,2026-12-04,4,200
+154,EMP005,Mobile Application,Improved page loading performance,2026-12-21,8,150
+155,EMP001,AI Chatbot,Updated project documentation,2026-12-18,2,100
+156,EMP010,Data Analytics,Reviewed requirements and acceptance criteria,2026-12-18,4,180
+157,EMP005,Website Development,Participated in project planning,2026-12-10,3,200
+158,EMP006,Mobile Application,Participated in project planning,2026-12-13,9,150
+159,EMP003,AI Chatbot,Implemented authentication workflow,2026-12-01,6,100
+160,EMP012,Data Analytics,Designed user interface components,2026-12-06,7,180
+161,EMP005,Website Development,Reviewed requirements and acceptance criteria,2026-12-10,8,200
+162,EMP001,Mobile Application,Improved page loading performance,2026-12-01,7,150
+163,EMP004,AI Chatbot,Reviewed database structure,2026-12-01,8,100
+164,EMP010,Data Analytics,Improved page loading performance,2026-12-13,7,180
+165,EMP005,Website Development,Fixed reported software defects,2026-12-16,8,200
+166,EMP006,Mobile Application,Implemented authentication workflow,2026-12-06,6,150
+167,EMP001,AI Chatbot,Updated project documentation,2026-12-14,5,100
+168,EMP004,Data Analytics,Fixed reported software defects,2026-12-02,5,180
+169,EMP011,Website Development,Improved page loading performance,2026-12-17,5,200
+170,EMP012,Mobile Application,Prepared test cases and executed testing,2026-12-21,7,150
+171,EMP001,AI Chatbot,Improved page loading performance,2026-12-11,2,100
+172,EMP003,Data Analytics,Participated in project planning,2026-12-21,6,180
+173,EMP007,Website Development,Improved page loading performance,2026-12-11,6,200
+174,EMP011,Mobile Application,Improved page loading performance,2026-12-05,9,150
+175,EMP009,AI Chatbot,Improved page loading performance,2026-12-14,7,100
+176,EMP004,Data Analytics,Implemented authentication workflow,2026-12-21,8,180
+177,EMP001,Website Development,Fixed reported software defects,2026-12-14,2,200
+178,EMP011,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-09,5,150
+179,EMP006,AI Chatbot,Integrated application programming interface,2026-12-18,8,100
+180,EMP004,Data Analytics,Updated project documentation,2026-12-17,4,180
+181,EMP009,Website Development,Updated project documentation,2026-12-02,6,200
+182,EMP001,Mobile Application,Designed user interface components,2026-12-17,4,150
+183,EMP005,AI Chatbot,Updated project documentation,2026-12-05,7,100
+184,EMP010,Data Analytics,Implemented authentication workflow,2026-12-06,6,180
+185,EMP008,Website Development,Integrated application programming interface,2026-12-08,4,200
+186,EMP005,Mobile Application,Participated in project planning,2026-12-12,3,150
+187,EMP010,AI Chatbot,Designed user interface components,2026-12-01,4,100
+188,EMP012,Data Analytics,Participated in project planning,2026-12-21,3,180
+189,EMP008,Website Development,Improved page loading performance,2026-12-14,2,200
+190,EMP011,Mobile Application,Participated in project planning,2026-12-01,2,150
+191,EMP004,AI Chatbot,Reviewed requirements and acceptance criteria,2026-12-16,3,100
+192,EMP008,Data Analytics,Prepared test cases and executed testing,2026-12-02,8,180
+193,EMP010,Website Development,Fixed reported software defects,2026-12-03,5,200
+194,EMP012,Mobile Application,Reviewed requirements and acceptance criteria,2026-12-20,3,150
+195,EMP008,AI Chatbot,Implemented authentication workflow,2026-12-08,4,100
+196,EMP005,Data Analytics,Participated in project planning,2026-12-01,4,180
+197,EMP004,Website Development,Improved page loading performance,2026-12-06,6,200
+198,EMP011,Mobile Application,Designed user interface components,2026-12-17,4,150
+199,EMP001,AI Chatbot,Designed user interface components,2026-12-14,4,100
+200,EMP011,Data Analytics,Updated project documentation,2026-12-10,2,180

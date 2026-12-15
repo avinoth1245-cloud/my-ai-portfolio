@@ -1,0 +1,251 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS-00001,EMP-008,Website Redesign,Create responsive layout,2026-01-13,5.0,150
+TS-00002,EMP-019,Customer Portal,Implement login page,2026-12-13,5.0,100
+TS-00003,EMP-017,Mobile App,Design onboarding screen,2026-01-16,1.5,150
+TS-00004,EMP-008,Data Migration,Map legacy database fields,2026-10-15,2.0,240
+TS-00005,EMP-025,Mobile App,Update settings page,2026-05-23,6.0,80
+TS-00006,EMP-025,Customer Portal,Review UI components,2026-06-24,3.0,150
+TS-00007,EMP-012,Inventory Management,Create stock summary report,2026-02-17,3.0,200
+TS-00008,EMP-013,Data Migration,Validate migrated data,2026-01-23,5.0,100
+TS-00009,EMP-019,AI Timesheet Reporter,Test employee-hours aggregation,2026-05-31,6.0,200
+TS-00010,EMP-003,Customer Portal,Implement login page,2026-01-24,5.0,160
+TS-00011,EMP-006,Customer Portal,Implement login page,2026-07-14,3.0,200
+TS-00012,EMP-020,Inventory Management,Test inventory alerts,2026-04-18,5.0,100
+TS-00013,EMP-015,Website Redesign,Update landing page,2026-10-01,5.0,120
+TS-00014,EMP-022,Mobile App,Integrate REST API,2026-11-24,5.0,150
+TS-00015,EMP-013,Inventory Management,Create stock summary report,2026-04-28,6.0,200
+TS-00016,EMP-007,Inventory Management,Create stock summary report,2026-04-19,7.0,200
+TS-00017,EMP-005,Website Redesign,Optimize image assets,2026-07-22,7.0,300
+TS-00018,EMP-024,Inventory Management,Update product records,2026-05-07,5.0,160
+TS-00019,EMP-005,Data Migration,Run migration tests,2026-10-26,3.0,150
+TS-00020,EMP-005,Data Migration,Run migration tests,2026-02-16,5.0,100
+TS-00021,EMP-013,Website Redesign,Update landing page,2026-12-15,3.0,100
+TS-00022,EMP-022,Mobile App,Update settings page,2026-08-28,4.0,80
+TS-00023,EMP-004,Website Redesign,Create responsive layout,2026-10-02,5.0,200
+TS-00024,EMP-017,Inventory Management,Optimize database query,2026-03-22,4.0,160
+TS-00025,EMP-021,Customer Portal,Fix navigation issue,2026-02-24,7.0,160
+TS-00026,EMP-018,Data Migration,Prepare migration summary,2026-04-12,2.0,120
+TS-00027,EMP-004,Data Migration,Map legacy database fields,2026-11-03,3.0,80
+TS-00028,EMP-003,Inventory Management,Test inventory alerts,2026-05-03,1.0,100
+TS-00029,EMP-005,Website Redesign,Optimize image assets,2026-02-05,9.0,120
+TS-00030,EMP-007,Website Redesign,Optimize image assets,2026-10-09,2.0,240
+TS-00031,EMP-015,Data Migration,Clean source records,2026-06-09,3.0,200
+TS-00032,EMP-011,Data Migration,Run migration tests,2026-03-03,2.0,100
+TS-00033,EMP-001,AI Timesheet Reporter,Test employee-hours aggregation,2026-10-11,2.0,150
+TS-00034,EMP-011,AI Timesheet Reporter,Develop data validation module,2026-04-28,1.0,80
+TS-00035,EMP-007,AI Timesheet Reporter,Test employee-hours aggregation,2026-05-02,3.0,300
+TS-00036,EMP-016,Data Migration,Clean source records,2026-10-20,4.0,150
+TS-00037,EMP-012,Mobile App,Fix notification bug,2026-02-18,1.5,240
+TS-00038,EMP-022,Mobile App,Test app performance,2026-08-28,6.0,80
+TS-00039,EMP-004,Website Redesign,Create responsive layout,2026-02-01,3.0,200
+TS-00040,EMP-014,Customer Portal,Update user profile API,2026-04-08,4.0,120
+TS-00041,EMP-015,Customer Portal,Test password reset flow,2026-08-25,2.0,100
+TS-00042,EMP-003,Data Migration,Map legacy database fields,2026-01-26,5.0,80
+TS-00043,EMP-013,Customer Portal,Update user profile API,2026-07-28,4.0,150
+TS-00044,EMP-009,AI Timesheet Reporter,Review timesheet entries,2026-07-14,0.5,240
+TS-00045,EMP-005,Mobile App,Integrate REST API,2026-08-05,5.0,300
+TS-00046,EMP-024,Customer Portal,Test password reset flow,2026-04-22,8.0,80
+TS-00047,EMP-002,Inventory Management,Create stock summary report,2026-01-26,4.0,120
+TS-00048,EMP-022,Data Migration,Map legacy database fields,2026-04-06,1.0,100
+TS-00049,EMP-019,Customer Portal,Review UI components,2026-03-03,8.0,150
+TS-00050,EMP-009,Data Migration,Map legacy database fields,2026-11-14,1.5,200
+TS-00051,EMP-022,Customer Portal,Test password reset flow,2026-05-03,2.0,120
+TS-00052,EMP-001,Website Redesign,Review accessibility,2026-08-23,3.0,100
+TS-00053,EMP-018,Mobile App,Update settings page,2026-10-16,10.0,100
+TS-00054,EMP-003,Customer Portal,Fix navigation issue,2026-05-16,1.5,200
+TS-00055,EMP-020,Customer Portal,Test password reset flow,2026-05-26,2.0,160
+TS-00056,EMP-022,Website Redesign,Test browser compatibility,2026-01-05,5.0,160
+TS-00057,EMP-024,AI Timesheet Reporter,Review timesheet entries,2026-05-16,1.5,100
+TS-00058,EMP-023,Data Migration,Clean source records,2026-05-20,3.0,150
+TS-00059,EMP-009,Inventory Management,Update product records,2026-11-21,6.0,300
+TS-00060,EMP-002,AI Timesheet Reporter,Develop data validation module,2026-11-21,3.0,160
+TS-00061,EMP-006,AI Timesheet Reporter,Build reporting dashboard,2026-03-08,5.0,160
+TS-00062,EMP-004,Website Redesign,Optimize image assets,2026-10-10,5.0,80
+TS-00063,EMP-019,AI Timesheet Reporter,Review timesheet entries,2026-10-07,1.0,200
+TS-00064,EMP-012,Data Migration,Clean source records,2026-08-09,1.5,160
+TS-00065,EMP-012,AI Timesheet Reporter,Build reporting dashboard,2026-04-18,5.0,100
+TS-00066,EMP-006,Data Migration,Run migration tests,2026-11-14,5.0,150
+TS-00067,EMP-014,Customer Portal,Review UI components,2026-01-13,2.0,200
+TS-00068,EMP-013,Website Redesign,Update landing page,2026-05-17,2.0,100
+TS-00069,EMP-012,AI Timesheet Reporter,Fix CSV import errors,2026-04-24,2.0,300
+TS-00070,EMP-013,Inventory Management,Update product records,2026-04-25,1.0,150
+TS-00071,EMP-012,Inventory Management,Test inventory alerts,2026-02-05,8.0,160
+TS-00072,EMP-001,Website Redesign,Test browser compatibility,2026-07-24,5.0,200
+TS-00073,EMP-002,AI Timesheet Reporter,Build reporting dashboard,2026-04-02,4.0,160
+TS-00074,EMP-014,AI Timesheet Reporter,Test employee-hours aggregation,2026-08-11,3.0,200
+TS-00075,EMP-009,Data Migration,Prepare migration summary,2026-03-01,3.0,150
+TS-00076,EMP-012,AI Timesheet Reporter,Fix CSV import errors,2026-01-01,4.0,150
+TS-00077,EMP-022,Mobile App,Design onboarding screen,2026-12-07,7.0,200
+TS-00078,EMP-011,AI Timesheet Reporter,Build reporting dashboard,2026-09-17,3.0,240
+TS-00079,EMP-022,Mobile App,Integrate REST API,2026-10-11,1.5,240
+TS-00080,EMP-018,Mobile App,Fix notification bug,2026-11-12,4.0,240
+TS-00081,EMP-015,AI Timesheet Reporter,Build reporting dashboard,2026-05-27,2.0,200
+TS-00082,EMP-024,Mobile App,Test app performance,2026-12-12,2.0,300
+TS-00083,EMP-003,Customer Portal,Implement login page,2026-05-26,4.0,200
+TS-00084,EMP-001,Customer Portal,Test password reset flow,2026-04-26,6.0,120
+TS-00085,EMP-015,AI Timesheet Reporter,Review timesheet entries,2026-09-01,4.0,100
+TS-00086,EMP-016,Mobile App,Update settings page,2026-04-10,5.0,240
+TS-00087,EMP-025,Mobile App,Fix notification bug,2026-03-17,5.0,80
+TS-00088,EMP-002,AI Timesheet Reporter,Fix CSV import errors,2026-04-23,2.0,300
+TS-00089,EMP-022,Data Migration,Clean source records,2026-03-04,4.0,300
+TS-00090,EMP-020,Data Migration,Prepare migration summary,2026-11-01,3.0,300
+TS-00091,EMP-006,Website Redesign,Test browser compatibility,2026-08-07,6.0,300
+TS-00092,EMP-021,Website Redesign,Optimize image assets,2026-08-19,2.0,150
+TS-00093,EMP-015,Inventory Management,Review warehouse data,2026-09-06,4.0,160
+TS-00094,EMP-018,AI Timesheet Reporter,Build reporting dashboard,2026-05-01,3.0,200
+TS-00095,EMP-023,AI Timesheet Reporter,Review timesheet entries,2026-03-19,2.0,120
+TS-00096,EMP-014,Customer Portal,Implement login page,2026-08-01,3.0,300
+TS-00097,EMP-025,AI Timesheet Reporter,Review timesheet entries,2026-08-04,3.0,80
+TS-00098,EMP-010,Data Migration,Run migration tests,2026-09-02,0.5,200
+TS-00099,EMP-016,Mobile App,Test app performance,2026-10-03,5.0,150
+TS-00100,EMP-011,Customer Portal,Test password reset flow,2026-08-12,4.0,240
+TS-00101,EMP-020,Website Redesign,Optimize image assets,2026-03-26,6.0,120
+TS-00102,EMP-003,Data Migration,Map legacy database fields,2026-07-21,4.0,80
+TS-00103,EMP-002,Website Redesign,Optimize image assets,2026-03-11,6.0,120
+TS-00104,EMP-011,Inventory Management,Optimize database query,2026-06-17,2.0,200
+TS-00105,EMP-016,Mobile App,Integrate REST API,2026-08-04,2.0,100
+TS-00106,EMP-008,AI Timesheet Reporter,Test employee-hours aggregation,2026-01-27,10.0,200
+TS-00107,EMP-008,Website Redesign,Create responsive layout,2026-11-30,1.0,80
+TS-00108,EMP-016,Customer Portal,Implement login page,2026-11-15,2.0,120
+TS-00109,EMP-023,Website Redesign,Create responsive layout,2026-10-16,8.0,300
+TS-00110,EMP-025,Inventory Management,Test inventory alerts,2026-03-27,4.0,100
+TS-00111,EMP-019,Customer Portal,Test password reset flow,2026-02-25,4.0,160
+TS-00112,EMP-003,Website Redesign,Optimize image assets,2026-07-23,8.0,150
+TS-00113,EMP-022,Data Migration,Clean source records,2026-02-22,5.0,160
+TS-00114,EMP-018,Data Migration,Map legacy database fields,2026-10-17,6.0,200
+TS-00115,EMP-001,Mobile App,Integrate REST API,2026-02-05,4.0,200
+TS-00116,EMP-021,Mobile App,Test app performance,2026-02-24,3.0,200
+TS-00117,EMP-020,Mobile App,Fix notification bug,2026-08-11,2.0,160
+TS-00118,EMP-011,Data Migration,Run migration tests,2026-08-27,3.0,160
+TS-00119,EMP-025,Customer Portal,Implement login page,2026-05-23,7.0,150
+TS-00120,EMP-001,Mobile App,Update settings page,2026-11-09,5.0,200
+TS-00121,EMP-009,Mobile App,Integrate REST API,2026-04-04,4.0,200
+TS-00122,EMP-018,Inventory Management,Test inventory alerts,2026-11-02,5.0,160
+TS-00123,EMP-016,AI Timesheet Reporter,Test employee-hours aggregation,2026-04-08,1.5,240
+TS-00124,EMP-015,Data Migration,Clean source records,2026-09-01,5.0,300
+TS-00125,EMP-010,AI Timesheet Reporter,Develop data validation module,2026-05-31,2.0,150
+TS-00126,EMP-014,Website Redesign,Test browser compatibility,2026-07-08,4.0,200
+TS-00127,EMP-009,Website Redesign,Test browser compatibility,2026-06-19,3.0,300
+TS-00128,EMP-011,Inventory Management,Test inventory alerts,2026-04-29,1.5,150
+TS-00129,EMP-009,AI Timesheet Reporter,Test employee-hours aggregation,2026-04-05,2.0,300
+TS-00130,EMP-007,Website Redesign,Test browser compatibility,2026-09-26,4.0,100
+TS-00131,EMP-023,Inventory Management,Update product records,2026-07-04,2.0,80
+TS-00132,EMP-018,Data Migration,Clean source records,2026-05-21,1.0,80
+TS-00133,EMP-004,Inventory Management,Update product records,2026-11-23,6.0,300
+TS-00134,EMP-011,AI Timesheet Reporter,Test employee-hours aggregation,2026-05-26,4.0,300
+TS-00135,EMP-004,Customer Portal,Implement login page,2026-05-10,8.0,300
+TS-00136,EMP-005,AI Timesheet Reporter,Fix CSV import errors,2026-09-09,1.5,80
+TS-00137,EMP-004,Customer Portal,Fix navigation issue,2026-06-05,1.5,150
+TS-00138,EMP-025,Data Migration,Run migration tests,2026-11-07,4.0,150
+TS-00139,EMP-019,Data Migration,Run migration tests,2026-08-19,7.0,160
+TS-00140,EMP-025,Mobile App,Integrate REST API,2026-10-19,4.0,100
+TS-00141,EMP-008,Customer Portal,Update user profile API,2026-05-16,5.0,120
+TS-00142,EMP-015,Customer Portal,Fix navigation issue,2026-02-08,2.0,240
+TS-00143,EMP-010,Website Redesign,Test browser compatibility,2026-08-29,3.0,150
+TS-00144,EMP-009,Website Redesign,Review accessibility,2026-08-21,1.5,150
+TS-00145,EMP-014,Website Redesign,Test browser compatibility,2026-12-05,6.0,150
+TS-00146,EMP-005,AI Timesheet Reporter,Test employee-hours aggregation,2026-04-26,5.0,160
+TS-00147,EMP-015,AI Timesheet Reporter,Develop data validation module,2026-03-26,6.0,160
+TS-00148,EMP-017,AI Timesheet Reporter,Fix CSV import errors,2026-06-05,5.0,160
+TS-00149,EMP-014,Data Migration,Run migration tests,2026-08-13,1.5,80
+TS-00150,EMP-008,Website Redesign,Review accessibility,2026-11-06,2.0,100
+TS-00151,EMP-019,Website Redesign,Test browser compatibility,2026-10-28,8.0,160
+TS-00152,EMP-009,AI Timesheet Reporter,Review timesheet entries,2026-08-29,4.0,300
+TS-00153,EMP-003,Customer Portal,Fix navigation issue,2026-08-12,5.0,300
+TS-00154,EMP-006,Mobile App,Integrate REST API,2026-07-29,3.0,100
+TS-00155,EMP-025,Inventory Management,Optimize database query,2026-09-11,3.0,240
+TS-00156,EMP-011,Data Migration,Map legacy database fields,2026-08-21,1.5,160
+TS-00157,EMP-022,AI Timesheet Reporter,Fix CSV import errors,2026-09-21,6.0,80
+TS-00158,EMP-020,Data Migration,Run migration tests,2026-07-31,1.0,200
+TS-00159,EMP-010,Mobile App,Test app performance,2026-01-27,2.0,120
+TS-00160,EMP-023,Mobile App,Test app performance,2026-03-04,1.0,150
+TS-00161,EMP-003,Customer Portal,Test password reset flow,2026-10-10,0.5,240
+TS-00162,EMP-016,Customer Portal,Implement login page,2026-08-25,8.0,120
+TS-00163,EMP-016,Website Redesign,Review accessibility,2026-09-18,5.0,240
+TS-00164,EMP-007,Mobile App,Fix notification bug,2026-08-22,4.0,240
+TS-00165,EMP-025,Data Migration,Prepare migration summary,2026-03-11,6.0,160
+TS-00166,EMP-010,Mobile App,Integrate REST API,2026-09-17,2.0,80
+TS-00167,EMP-005,Website Redesign,Review accessibility,2026-10-28,4.0,300
+TS-00168,EMP-015,Mobile App,Update settings page,2026-09-05,3.0,240
+TS-00169,EMP-025,Inventory Management,Update product records,2026-05-03,4.0,150
+TS-00170,EMP-013,Mobile App,Design onboarding screen,2026-06-12,5.0,240
+TS-00171,EMP-017,Website Redesign,Update landing page,2026-09-11,8.0,120
+TS-00172,EMP-004,Data Migration,Validate migrated data,2026-02-21,7.0,300
+TS-00173,EMP-021,Data Migration,Run migration tests,2026-01-08,5.0,240
+TS-00174,EMP-011,Customer Portal,Implement login page,2026-08-29,6.0,160
+TS-00175,EMP-022,Data Migration,Run migration tests,2026-11-29,1.5,200
+TS-00176,EMP-018,Data Migration,Run migration tests,2026-06-12,4.0,300
+TS-00177,EMP-008,AI Timesheet Reporter,Test employee-hours aggregation,2026-02-05,2.0,160
+TS-00178,EMP-015,Website Redesign,Create responsive layout,2026-08-11,9.0,100
+TS-00179,EMP-010,Customer Portal,Test password reset flow,2026-01-15,1.0,80
+TS-00180,EMP-019,Inventory Management,Test inventory alerts,2026-08-09,1.5,240
+TS-00181,EMP-020,Website Redesign,Update landing page,2026-03-29,2.0,240
+TS-00182,EMP-008,Website Redesign,Update landing page,2026-09-12,7.0,120
+TS-00183,EMP-015,Mobile App,Integrate REST API,2026-08-24,2.0,80
+TS-00184,EMP-019,Inventory Management,Review warehouse data,2026-03-22,1.5,200
+TS-00185,EMP-007,Inventory Management,Optimize database query,2026-05-09,4.0,160
+TS-00186,EMP-019,Mobile App,Test app performance,2026-02-24,2.0,200
+TS-00187,EMP-009,Inventory Management,Test inventory alerts,2026-01-12,9.0,240
+TS-00188,EMP-010,AI Timesheet Reporter,Test employee-hours aggregation,2026-01-26,7.0,300
+TS-00189,EMP-020,Customer Portal,Fix navigation issue,2026-06-30,2.0,150
+TS-00190,EMP-010,Inventory Management,Update product records,2026-11-18,1.5,80
+TS-00191,EMP-003,Mobile App,Design onboarding screen,2026-10-24,3.0,120
+TS-00192,EMP-018,Inventory Management,Test inventory alerts,2026-08-01,2.0,120
+TS-00193,EMP-009,Inventory Management,Review warehouse data,2026-09-14,7.0,120
+TS-00194,EMP-003,Mobile App,Integrate REST API,2026-06-23,6.0,300
+TS-00195,EMP-018,Customer Portal,Update user profile API,2026-12-13,5.0,240
+TS-00196,EMP-015,Inventory Management,Create stock summary report,2026-07-22,0.5,100
+TS-00197,EMP-004,Inventory Management,Test inventory alerts,2026-10-27,3.0,200
+TS-00198,EMP-020,Website Redesign,Update landing page,2026-08-30,1.0,200
+TS-00199,EMP-021,Customer Portal,Implement login page,2026-11-22,6.0,160
+TS-00200,EMP-010,Mobile App,Design onboarding screen,2026-03-13,1.0,80
+TS-00201,EMP-013,Mobile App,Design onboarding screen,2026-02-19,2.0,120
+TS-00202,EMP-019,Mobile App,Integrate REST API,2026-12-10,8.0,240
+TS-00203,EMP-020,Website Redesign,Update landing page,2026-08-01,5.0,300
+TS-00204,EMP-015,Mobile App,Integrate REST API,2026-01-17,5.0,150
+TS-00205,EMP-018,Mobile App,Fix notification bug,2026-07-05,1.5,200
+TS-00206,EMP-004,Website Redesign,Review accessibility,2026-02-01,3.0,150
+TS-00207,EMP-002,Mobile App,Design onboarding screen,2026-12-06,2.0,80
+TS-00208,EMP-003,Inventory Management,Update product records,2026-03-06,6.0,150
+TS-00209,EMP-011,Data Migration,Clean source records,2026-10-28,2.0,150
+TS-00210,EMP-005,Customer Portal,Fix navigation issue,2026-01-02,3.0,120
+TS-00211,EMP-005,Data Migration,Validate migrated data,2026-03-31,1.5,80
+TS-00212,EMP-006,AI Timesheet Reporter,Build reporting dashboard,2026-05-02,4.0,80
+TS-00213,EMP-024,Inventory Management,Create stock summary report,2026-03-06,5.0,100
+TS-00214,EMP-015,AI Timesheet Reporter,Fix CSV import errors,2026-08-18,6.0,100
+TS-00215,EMP-015,Data Migration,Clean source records,2026-11-11,1.0,160
+TS-00216,EMP-014,Website Redesign,Create responsive layout,2026-02-01,10.0,240
+TS-00217,EMP-003,Website Redesign,Create responsive layout,2026-09-09,5.0,300
+TS-00218,EMP-009,AI Timesheet Reporter,Build reporting dashboard,2026-11-08,1.5,120
+TS-00219,EMP-020,Data Migration,Prepare migration summary,2026-10-08,5.0,240
+TS-00220,EMP-004,Data Migration,Validate migrated data,2026-08-21,4.0,240
+TS-00221,EMP-014,Website Redesign,Create responsive layout,2026-12-02,5.0,150
+TS-00222,EMP-013,Mobile App,Fix notification bug,2026-07-31,3.0,300
+TS-00223,EMP-012,Mobile App,Design onboarding screen,2026-06-10,3.0,160
+TS-00224,EMP-003,Customer Portal,Review UI components,2026-02-04,1.5,100
+TS-00225,EMP-019,Mobile App,Design onboarding screen,2026-07-10,6.0,80
+TS-00226,EMP-012,Data Migration,Prepare migration summary,2026-06-18,5.0,240
+TS-00227,EMP-012,Website Redesign,Optimize image assets,2026-01-27,8.0,160
+TS-00228,EMP-008,AI Timesheet Reporter,Test employee-hours aggregation,2026-09-17,2.0,300
+TS-00229,EMP-019,AI Timesheet Reporter,Build reporting dashboard,2026-10-12,3.0,160
+TS-00230,EMP-020,Customer Portal,Review UI components,2026-10-15,9.0,80
+TS-00231,EMP-011,Website Redesign,Review accessibility,2026-01-15,2.0,160
+TS-00232,EMP-003,Inventory Management,Create stock summary report,2026-04-03,6.0,240
+TS-00233,EMP-013,Customer Portal,Implement login page,2026-02-16,5.0,150
+TS-00234,EMP-024,Mobile App,Test app performance,2026-06-24,2.0,160
+TS-00235,EMP-005,Inventory Management,Review warehouse data,2026-11-02,1.5,80
+TS-00236,EMP-015,Customer Portal,Fix navigation issue,2026-01-26,5.0,160
+TS-00237,EMP-009,Website Redesign,Optimize image assets,2026-09-06,4.0,240
+TS-00238,EMP-010,Customer Portal,Fix navigation issue,2026-02-28,3.0,100
+TS-00239,EMP-002,Website Redesign,Test browser compatibility,2026-09-07,4.0,160
+TS-00240,EMP-010,Customer Portal,Review UI components,2026-11-03,1.0,150
+TS-00241,EMP-001,Customer Portal,Update user profile API,2026-05-11,3.0,100
+TS-00242,EMP-017,Mobile App,Test app performance,2026-03-31,1.5,150
+TS-00243,EMP-014,Data Migration,Validate migrated data,2026-02-06,3.0,80
+TS-00244,EMP-019,AI Timesheet Reporter,Fix CSV import errors,2026-02-09,6.0,240
+TS-00245,EMP-011,Mobile App,Test app performance,2026-05-29,1.5,80
+TS-00246,EMP-003,Customer Portal,Fix navigation issue,2026-08-24,6.0,200
+TS-00247,EMP-017,Mobile App,Design onboarding screen,2026-05-05,3.0,240
+TS-00248,EMP-011,AI Timesheet Reporter,Fix CSV import errors,2026-06-08,5.0,150
+TS-00249,EMP-025,Customer Portal,Implement login page,2026-09-19,5.0,150
+TS-00250,EMP-004,Inventory Management,Test inventory alerts,2026-11-27,6.0,150
